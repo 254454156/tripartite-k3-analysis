@@ -1,0 +1,21 @@
+# Python Dependencies
+# Required packages for Tripartite Convergence to k=3 theory reproduction
+
+# Core scientific computing
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Graphics and plotting
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Data processing
+openpyxl>=3.0.0
+
+# Optional: Jupyter support
+jupyter>=1.0.0
+ipython>=7.0.0
+
+# System utilities
+pathlib2>=2.3.0

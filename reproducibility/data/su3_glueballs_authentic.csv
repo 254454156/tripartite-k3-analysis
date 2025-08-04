@@ -1,0 +1,12 @@
+jpc,mass_gev,error_gev,source,confidence
+0^{++},1.653,0.026,Athenodorou & Teper (2020),high
+0^{++*},2.842,0.04,Athenodorou & Teper (2020),high
+2^{++},2.376,0.032,Athenodorou & Teper (2020),high
+2^{++*},3.3,0.05,Athenodorou & Teper (2020),high
+0^{-+},2.561,0.04,Athenodorou & Teper (2020),high
+0^{-+*},3.54,0.08,Athenodorou & Teper (2020),high
+1^{--},4.12,0.08,Athenodorou & Teper (2020),high
+1^{+-},2.944,0.042,Athenodorou & Teper (2020),high
+2^{-+},3.1,0.15297058540778355,Morningstar & Peardon (1999),medium
+3^{+-},3.55,0.1746424919657298,Morningstar & Peardon (1999),medium
+3^{++},3.69,0.18439088914585774,Morningstar & Peardon (1999),medium
